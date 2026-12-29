@@ -1,0 +1,21 @@
+{
+  "name": "react-ol-geoserver",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Generalized React + OpenLayers + Vite starter template for connecting to GeoServer (WMS & WFS)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "ol": "^10.3.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.0"
+  }
+}
